@@ -1,0 +1,12 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const Productos_1 = require("./Productos");
+const Inventario_1 = require("./Inventario");
+const inventario = new Inventario_1.Inventario();
+console.log(`Esta es el inventario de la tienda "SUPERKICK".`);
+inventario.agregarProducto(new Productos_1.Producto(109, "lentejas", 5, 1));
+inventario.agregarProducto(new Productos_1.Producto(527, "arrozz", 10, 2));
+inventario.agregarProducto(new Productos_1.Producto(438, "frijoles", 4, 3));
+inventario.listaProducto();
+console.log("Total de todos los productos:", inventario.total() + `mil.`);
+inventario.buscarNombre(`arrozz`);
